@@ -13,7 +13,8 @@
 :bulb: **Tip:** You can find a detailed explanation for the features in-game
 
 ## Automation
-
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_automation.png" alt="autom" width="600"/>
+>
 > - Strafebot
 > - AutoFPS
 > - RPG
@@ -21,6 +22,8 @@
 > - FPS on bounce
 
 ## Jumping
+><img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_jumping.png" alt="jumping" width="600"/>
+>
 > - Fixed FPS (simulates a stable fps)
 > - Bunnyhopping
 > - Hit/Jump analyzers
@@ -34,14 +37,20 @@
 > - Disallow halfbeat (only for the brave)
 
 ## RPG
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_rpg.png" alt="rpg" width="400"/>
+>
 > - Show RPG timings/angles
 > - Change how the RPG behaves
 
 ## Game
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_game.png" alt="game" width="600"/>
+>
 > - Asset Manager (edit world materials and shaders)
 > - Menu Browser (Browse all loaded .menu files)
 
 ## Visuals
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_visuals.png" alt="visuals" width="600"/>
+>
 > - Velometer
 > - Coordinates
 > - Crosshair color
@@ -56,9 +65,13 @@
 > - Draw curve speed
 
 ## Jump builder
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_jumpbuilder.png" alt="jbuilder" width="600"/>
+>
 > - Craft jumps in the menu (very epic)
 
 ## Jump Preview
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_jumppreview.png" alt="jpreview" width="600"/>
+
 > - Record jumps
 > - Segment jumps
 > - Save/load jumps
