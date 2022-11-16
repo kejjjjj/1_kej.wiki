@@ -128,8 +128,8 @@ __Segmenting__
 
 - ### Segments
 
-Segment slider: change current segment
-
+> Segment slider: change current segment
+>
 > Add: Add a segment
 >
 > Delete: Delete a segment
