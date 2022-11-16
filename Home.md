@@ -77,6 +77,14 @@ You can't always rely on the strafebot to do all the work for you, because when 
 
 The autofps ignores vertical velocity completely, so it will always fail at height bounces. You can counteract this by using the "spacebar 333fps" to use 333fps whenever you need.
 
+### Examples 
+
+> using W after bounce to guide the bot
+
+![awkward_bounce01](https://github.com/kejjjjj/1_kej/blob/master/resources/awkward_bounce01.gif)
+> S tech after bounce
+
+![awkward_bounce02](https://github.com/kejjjjj/1_kej/blob/master/resources/awkward_bounce02.gif)
 
 - ## How to record and segment jumps
 
