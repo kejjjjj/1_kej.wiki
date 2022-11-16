@@ -98,10 +98,45 @@ __Segmenting__
 8. To merge this segment to the original recording, press the "Merge" button
 9. Done
 
-# How to use the jump builder
+💡 Tip: You can see all jump preview hotkeys from Jump Preview/Help
 
+- ## How to use the jump builder
+❗ The bot will do the same action during each segment. (e.g. WA for 100 frames in segment 0, WD for 50 frames in segment 1)
+
+❗ the "Modify Start" button will __ONLY__ appear when you are on Segment 0
+
+## Contents
+
+- ### Segments
+
+Segment slider: change current segment
+
+> Add: Add a segment
+>
+> Delete: Delete a segment
+>
+> Insert: Insert a segment (-1 from selected segment)
+
+- ### Editing
+
+> Frame: Currently selected frame (this is only for visualization)
+> Frame count: How many frames will the bot do this action for
+
+
+- ### Directional keys (WASD)
+
+> These control the direction where the bot strafes
+
+- ### Project
+>
+> Modify Start: You can use this to edit the starting position in case you created the project from a bad position/angle
+>
+> Delete Project: Deletes the current project
+
+💡 Tip: The jump builder uses the same hotkeys as Jump Preview
 
 # Things to keep in mind
 1. Changing the settings from the "Jumping" category can lead to unexpected behaviour (e.g. inability to slide from bounces)
 2. Most of the features here take time to learn, so don't expect to be a master instantly 😃 
-3. you __CANNOT_ record demos when __fixed fps__ is enabled, because the demos are always broken
+3. you _CANNOT_ record demos when __fixed fps__ is enabled, because the demos are always broken
+4. __fixed fps__ will cause frame skipping in the jump preview and jump builder
