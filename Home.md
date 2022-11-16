@@ -71,7 +71,7 @@
 
 ## Jump Preview
 > <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_jumppreview.png" alt="jpreview" width="600"/>
-
+>
 > - Record jumps
 > - Segment jumps
 > - Save/load jumps
@@ -126,8 +126,6 @@ __Segmenting__
 
 ❗ the "Modify Start" button will __ONLY__ appear when you are on Segment 0
 
-## Contents
-
 - ### Segments
 
 Segment slider: change current segment
@@ -141,6 +139,7 @@ Segment slider: change current segment
 - ### Editing
 
 > Frame: Currently selected frame (this is only for visualization)
+
 > Frame count: How many frames will the bot do this action for
 
 
