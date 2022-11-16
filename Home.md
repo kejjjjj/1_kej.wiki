@@ -1,0 +1,107 @@
+# **1_kej**
+
+![](http://16.170.254.129/banner.png)
+
+---
+
+
+# **Installation**
+> Drop the contents of the [early_version](https://github.com/kejjjjj/1_kej/tree/master/early_version) folder into your cod4 directory
+
+
+# **Features**
+:bulb: **Tip:** You can find a detailed explanation for the features in-game
+
+## Automation
+
+> - Strafebot
+> - AutoFPS
+> - RPG
+> - Auto500
+> - FPS on bounce
+
+## Jumping
+> - Fixed FPS (simulates a stable fps)
+> - Bunnyhopping
+> - Hit/Jump analyzers
+> - Unlimited bouncing
+> - Terrain bouncing
+> - Adjust bounce height
+> - Always bounce (bounce from any surface with ease)
+> - Steeper bounces
+> - Bounce calculator
+> - Custom weapon animations
+> - Disallow halfbeat (only for the brave)
+
+## RPG
+> - Show RPG timings/angles
+> - Change how the RPG behaves
+
+## Game
+> - Asset Manager (edit world materials and shaders)
+> - Menu Browser (Browse all loaded .menu files)
+
+## Visuals
+> - Velometer
+> - Coordinates
+> - Crosshair color
+> - Anglehelper (for strafing)
+> - FPS assist (fps bar & text)
+> - Bounceable surface (tells you if the surface you are looking at can be bounced)
+> - Elevatable surface (tells you if the surface you are looking at can be elevated)
+> - Custom viewhands
+> - Change crosshair color based on your distance to a transfer zone
+> - Velocity direction
+> - World axes (optionally can also draw the optimal angle)
+> - Draw curve speed
+
+## Jump builder
+> - Craft jumps in the menu (very epic)
+
+## Jump Preview
+> - Record jumps
+> - Segment jumps
+> - Save/load jumps
+> - Playback jumps
+
+# Tutorials
+
+- ## Properly using the strafebot and autofps
+❗ the strafebot is able to perform just about any jump if used right
+
+❗ the autofps focuses on speed rather than height
+
+❗  It is recommended to keep the "Long 125fps" feature disabled if you need to do a 333 flick in mid-air 
+
+You can't always rely on the strafebot to do all the work for you, because when performing awkward jumps the bot easily loses track of where it is supposed to go. You can counteract this by manually controlling your direction using your WASD keys. 
+
+The autofps ignores vertical velocity completely, so it will always fail at height bounces. You can counteract this by using the "spacebar 333fps" to use 333fps whenever you need.
+
+
+- ## How to record and segment jumps
+
+__Recording__
+1. Bind recording and segmenting from __Controls/Multiplayer__ Controls
+2. Press your recording key and start moving around (You should see a "RECORDING" text on the screen)
+3. Once you are done recording, either press the key again or open the menu
+4. Open the Jump Preview tab from the menu
+5. Done
+
+__Segmenting__
+1. In the Jump Preview tab: go to the frame where you want to start the segment from
+2. Press the "Mark Segment" button in the menu and close the menu after that
+3. Now you need to press the segmenting keybind
+4. You will be teleported to where you marked the segment and then you will be launched after the specified time has passed (Jump Preview/Preferences)
+5. Once you are done recording, either press the key again or open the menu
+6. Open the Jump Preview tab from the menu
+7. You can now see the segmented jump recording
+8. To merge this segment to the original recording, press the "Merge" button
+9. Done
+
+# How to use the jump builder
+
+
+# Things to keep in mind
+1. Changing the settings from the "Jumping" category can lead to unexpected behaviour (e.g. inability to slide from bounces)
+2. Most of the features here take time to learn, so don't expect to be a master instantly 😃 
+3. you __CANNOT_ record demos when __fixed fps__ is enabled, because the demos are always broken
