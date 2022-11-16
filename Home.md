@@ -1,6 +1,6 @@
 # **1_kej**
 
-![](http://16.170.254.129/banner.png)
+![](https://github.com/kejjjjj/1_kej/blob/master/resources/banner.png)
 
 ---
 
