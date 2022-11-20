@@ -6,7 +6,7 @@
 
 
 # **Installation**
-> Drop the contents of the [early_version](https://github.com/kejjjjj/1_kej/releases) folder into your cod4 directory
+> Drop the contents of the [early_version](https://github.com/kejjjjj/1_kej/blob/master/early_version.rar) folder into your cod4 directory
 
 
 # **Features**
