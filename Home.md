@@ -12,6 +12,12 @@
 # **Features**
 :bulb: **Tip:** You can find a detailed explanation for the features in-game
 
+# **How to use**
+1. Launch CoD4 with the 1_kej_v2 mod
+2. Devmap any map
+3. Press your quickresponse bind to open the menu
+
+
 ## Automation
 > <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_automation.png" alt="autom" width="600"/>
 >
