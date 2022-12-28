@@ -6,7 +6,18 @@
 
 
 # **Installation**
-> Drop the contents of the [early_version](https://github.com/kejjjjj/1_kej/blob/master/early_version.rar) folder into your cod4 directory
+
+If you are unable to follow these steps, I can't help you. Please do not message me about this, thanks.
+
+
+1. Download [7-Zip](https://www.7-zip.org/) or [WinRAR](https://www.win-rar.com/)
+2. Extract the [early_version](https://github.com/kejjjjj/1_kej/blob/master/early_version.rar) file
+3. Move the __CONTENTS__ of the extracted file to your __Call of Duty 4__ directory
+- Do not move the actual extracted folder into your __Call of Duty 4__ folder
+- Move the contents to the __ROOT__ folder of __Call of Duty 4__, do NOT move them to a subfolder
+
+## ~~Old guide~~ (removed for being too hard to understand)
+> ~~Drop the contents of the [early_version](https://github.com/kejjjjj/1_kej/blob/master/early_version.rar) folder into your cod4 directory~~
 
 
 # **Features**
