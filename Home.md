@@ -65,6 +65,10 @@ If you are unable to follow these steps, I can't help you. Please do not message
 > - Asset Manager (edit world materials and shaders)
 > - Menu Browser (Browse all loaded .menu files)
 
+## Map
+> <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_map.png" alt="game" width="600"/>
+>
+> - Draw all terrain barriers
 ## Visuals
 > <img src="https://github.com/kejjjjj/1_kej/blob/master/resources/i_visuals.png" alt="visuals" width="600"/>
 >
